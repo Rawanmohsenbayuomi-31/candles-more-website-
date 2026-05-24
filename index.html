@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Candles & More</title>
+
+  <!-- Bootstrap -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+  <!-- Font Awesome -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+    integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+    crossorigin="anonymous" referrerpolicy="no-referrer" />
+  <!-- Google Font -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link
+    href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:ital,wght@0,100..900;1,100..900&family=Marcellus&display=swap"
+    rel="stylesheet">
+
+  <!-- CSS -->
+  <link rel="stylesheet" href="css/style.css">
+</head>
+
+<body>
+
+  <section class="hero-section">
+
+    <!-- Navbar -->
+
+    <nav class="navbar navbar-expand-lg navbar-light">
+      <div class="container">
+
+        <a class="navbar-brand" href="#">
+          Candles
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navMenu">
+
+          <span class="navbar-toggler-icon"></span>
+
+        </button>
+
+        <div class="collapse navbar-collapse" id="navMenu">
+
+          <ul class="navbar-nav ms-auto gap-lg-4">
+
+            <li class="nav-item custom-link">
+              <a class="nav-link active" href="#home">
+                HOME
+              </a>
+            </li>
+
+            <li class="nav-item custom-link">
+              <a class="nav-link" href="#about">
+                About
+              </a>
+            </li>
+
+            <li class="nav-item custom-link">
+              <a class="nav-link" href="#products">
+                Blog
+              </a>
+            </li>
+
+            <li class="nav-item custom-link">
+              <a class="nav-link" href="#products">
+                PRODUCTS
+              </a>
+            </li>
+
+            <li class="nav-item custom-link">
+              <a class="nav-link" href="#contact">
+                CONTACT
+              </a>
+            </li>
+
+            <li class="nav-item">
+              <a class="nav-link position-relative" href="#">
+                🛒
+                <span id="cartCount" class="badge position-absolute translate-middle"
+                  style="background-color: coral;">0</span>
+              </a>
+            </li>
+
+            <li class="nav-item d-block d-lg-none">
+              <a class="btn btn-login mt-3 w-100" href="login.html">
+                login
+              </a>
+            </li>
+
+            <li class="nav-item d-block d-lg-none mb-3">
+              <a class="btn btn-login mt-3 w-100" href="signup.html">
+                sign up
+              </a>
+            </li>
+          </ul>
+
+        </div>
+
+      </div>
+    </nav>
+
+    <!-- Hero Content -->
+
+    <div class="container hero-content" id="home">
+
+      <div class="hero-box">
+
+        <div class="circle one"></div>
+        <div class="circle two"></div>
+        <div class="circle three"></div>
+
+        <h1>
+          CANDLES <br>
+          & MORE
+        </h1>
+
+        <p>
+          consectetur. Volutpat fames nunc tellus risus
+          ultrices ligula . Vitae ligula a lectus rhoncus
+          mauris vel pretium ultricies. Tempor cras dui in
+          ut nunc in facilisi.
+        </p>
+
+        <button class="shop-btn">
+          Shop Now
+        </button>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- Stats -->
+  <section class="stats py-4">
+    <div class="container">
+      <div class="row text-center">
+        <div class="col-md-4 mb-3">
+          <h5>Perfect Quality</h5>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <h5>200K Users</h5>
+        </div>
+
+        <div class="col-md-4 mb-3">
+          <h5>100% Natural</h5>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="about-section" id="about">
+
+    <div class="container-fluid p-0">
+
+      <div class="row g-0 align-items-center">
+
+        <!-- LEFT -->
+
+        <div class="col-lg-6">
+
+          <div class="about-content">
+
+            <h2>About Us</h2>
+
+            <p>
+              Lorem ipsum dolor sit amet consectetur.
+              Volutpat fames nunc tellus risus ultrices
+              ligula . Vitae ligula a lectus rhoncus
+              mauris vel pretium ultricies. Tempor cras
+              dui in ut nunc in facilisi.
+            </p>
+
+            <div class="about-buttons">
+
+              <button class="about-btn">
+                Discover more
+              </button>
+
+              <button class="about-btn">
+                Shop Now
+              </button>
+
+            </div>
+
+          </div>
+
+        </div>
+
+        <!-- RIGHT -->
+
+        <div class="col-lg-6">
+
+          <div class="about-image">
+
+            <img src="images/obraz 3.png" alt="candles">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+  </section>
+
+
+  <!-- Products -->
+  <section class="products py-5" id="products">
+    <div class="container">
+      <h2 class="text-center section-title mb-5">Bestsellers</h2>
+
+      <div class="row g-4">
+
+        <div class="col-md-4">
+          <div class="product-card text-center p-3">
+            <img src="images/obraz 7.png" class="img-fluid rounded-4 mb-3 " style="border: 10px solid #DB734C;"
+              alt="product">
+
+            <h3>Soy Cake</h3>
+            <p>Lorem ipsum dolor sit amet </p>
+            <span>$15</span>
+            <button class="btn hero-btn mt-3 w-100 add-cart">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="product-card text-center p-3">
+            <img src="images/obraz 8.png" class="img-fluid rounded-4 mb-3" style="border: 10px solid #BFD8D2;"
+              alt="product">
+
+            <h3>Soy Tundra</h3>
+            <p>Zapach piżmu i mchu dębowego </p>
+            <span>$50</span>
+            <button class="btn hero-btn mt-3 w-100 add-cart">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+        <div class="col-md-4">
+          <div class="product-card text-center p-3">
+            <img src="images/obraz 13.png" class="img-fluid rounded-4 mb-3" style="border: 10px solid #D9754F;"
+              alt="product">
+
+            <h3>Love Story</h3>
+            <p>Nuta pomarańczy połączona z wanilią i skórką cytryny </p>
+            <span>$20</span>
+            <button class="btn hero-btn mt-3 w-100 add-cart">
+              Add To Cart
+            </button>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="text-center mt-5">
+        <a class="btn hero-btn px-5" href="products.html">See More</a>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="follow-section" id="contact">
+
+    <div class="container">
+
+      <!-- TITLE -->
+
+      <h2 class="follow-title">
+        follow us here
+      </h2>
+
+      <div class="row align-items-center gy-5">
+
+        <!-- LEFT SIDE -->
+
+        <div class="col-lg-5">
+
+          <div class="social-box">
+
+            <!-- Instagram -->
+
+            <a class="text-decoration-none social-item" href="______">
+
+              <i class="fa-brands fa-instagram"></i>
+
+              <span>@Candlesand more</span>
+
+            </a>
+
+            <!-- Twitter -->
+
+            <a class="text-decoration-none social-item" href="______>">
+
+              <i class="fa-brands fa-twitter"></i>
+
+              <span>@Candlesand more</span>
+
+            </a>
+
+            <!-- Youtube -->
+
+            <a class="text-decoration-none social-item" href="______>">
+
+              <i class="fa-brands fa-youtube"></i>
+
+              <span>@Candlesand more</span>
+
+            </a>
+
+          </div>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="col-lg-7">
+
+          <div class="gallery">
+
+            <img class="img1" src="images/obraz 10.png" alt="">
+
+            <img class="img2" src="images/obraz 12.png" alt="">
+
+            <img class="img3" src="images/obraz 11.png" alt="">
+
+          </div>
+
+        </div>
+
+      </div>
+
+    </div>
+
+  </section>
+
+  <!-- FOOTER -->
+
+  <footer class="footer-section">
+
+    <div class="container">
+
+      <div class="row gy-4">
+
+        <!-- Logo -->
+
+        <div class="col-lg-4">
+
+          <div class="footer-logo">
+
+            <h2>
+              Candles & <br>
+              more
+            </h2>
+
+          </div>
+
+        </div>
+
+        <!-- Links -->
+
+        <div class="col-lg-4 col">
+
+          <ul class="footer-links">
+
+            <li><a href="#">About</a></li>
+            <li><a href="#">Blog</a></li>
+            <li><a href="#">Terms of service</a></li>
+            <li><a href="#">products</a></li>
+
+          </ul>
+
+        </div>
+
+        <!-- Contact -->
+
+        <div class="col-lg-4 col">
+
+          <ul class="footer-links">
+
+            <li><a href="#">contact us</a></li>
+            <li><a href="#">support</a></li>
+            <li><a href="#">privacy policy</a></li>
+            <li><a href="#">FAQ</a></li>
+
+          </ul>
+
+        </div>
+
+      </div>
+      <div class="container text-center py-4">
+        <p>© 2026 Candles & More. All Rights Reserved.</p>
+      </div>
+    </div>
+
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+  <script src="js/script.js"></script>
+</body>
+
+</html>
